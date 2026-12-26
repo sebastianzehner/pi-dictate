@@ -96,7 +96,7 @@ const dbg = (msg: string) => {
 // rolling text REPLACES itself on every update; the string "DONE" requests
 // the final. The server never closes the connection on its own — the client
 // must close it (cleanup does).
-const STT_URL = process.env.DICTATE_STT_URL ?? "ws://mac-studio.lan:6006";
+const STT_URL = process.env.DICTATE_STT_URL ?? "ws://sumpfgeist.lan:6006";
 
 // Optional live preview of the rolling text in the status row.
 const LIVE_PREVIEW = false;

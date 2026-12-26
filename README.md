@@ -68,7 +68,7 @@ Environment variables, read when the extension loads (restart pi after changes):
 
 | Variable          | Default                    | Effect                                                   |
 | ----------------- | -------------------------- | -------------------------------------------------------- |
-| `DICTATE_STT_URL` | `ws://mac-studio.lan:6006` | WebSocket URL of the sherpa-onnx server                  |
+| `DICTATE_STT_URL` | `ws://sumpfgeist.lan:6006` | WebSocket URL of the sherpa-onnx server                  |
 | `DICTATE_DEBUG`   | off                        | `1` appends lifecycle events to `/tmp/dictate-debug.log` |
 
 ## Usage
